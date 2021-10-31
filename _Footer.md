@@ -1,1 +1,1 @@
-Во второй части заменю fakeStorage на БД. Буду использовать PostgreSql
+Во второй часте заменю fakeStorage на БД. Буду использовать PostgreSQL.
